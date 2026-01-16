@@ -1,0 +1,27 @@
+<div class="featuredcourses-container">
+    {{#courses}}
+        <div class="featuredcourses-card">
+
+            <div class="featuredcourses-img">
+                <img src="{{image}}" alt="{{fullname}}">
+            </div>
+
+            <a href="{{url}}" target="_blank" class="featuredcourses-btn" rel="noopener">
+                ACESSAR
+            </a>
+
+            <div class="featuredcourses-info">ℹ
+                <div class="featuredcourses-tooltip">
+                    <p><strong>{{fullname}}</strong></p>
+
+                    {{#periodo}}<p><strong>Período:</strong> {{periodo}}</p>{{/periodo}}
+                    {{#horario}}<p><strong>Horário:</strong> {{horario}}</p>{{/horario}}
+                    {{#modalidade}}<p><strong>Modalidade:</strong> {{modalidade}}</p>{{/modalidade}}
+                    {{#localreal}}<p><strong>Local:</strong> {{localreal}}</p>{{/localreal}}
+                    {{#publico}}<p><strong>Público-alvo:</strong> {{publico}}</p>{{/publico}}
+                </div>
+            </div>
+
+        </div>
+    {{/courses}}
+</div>
